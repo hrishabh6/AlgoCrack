@@ -1,0 +1,24 @@
+[submodule "Helm"]
+	path = Helm
+	url = git@github.com:hrishabh6/Algocrack-Helmchart.git
+[submodule "CodeExecutionEngine"]
+	path = CodeExecutionEngine
+	url = git@github.com:hrishabh6/CodeExecutionEngine.git
+[submodule "frontend"]
+	path = frontend
+	url = git@github.com:hrishabh6/AlgoCrack-Frontend.git
+[submodule "api-gateway"]
+	path = api-gateway
+	url = git@github.com:hrishabh6/AlgoCrack-APIGateway.git
+[submodule "auth-service"]
+	path = auth-service
+	url = git@github.com:hrishabh6/AlgoCrack-AuthService.git
+[submodule "problem-service"]
+	path = problem-service
+	url = git@github.com:hrishabh6/AlgoCrack-ProblemService.git
+[submodule "submission-service"]
+	path = submission-service
+	url = git@github.com:hrishabh6/AlgoCrack-SubmissionService.git
+[submodule "k8s"]
+	path = k8s
+	url = https://github.com/hrishabh6/Deployment-Algocrack
